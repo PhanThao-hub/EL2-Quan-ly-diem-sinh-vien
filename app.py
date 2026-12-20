@@ -12,7 +12,7 @@ data = {
 df = pd.DataFrame(data)
 print(df)
 
-
+#2 Tinh diem tong ket
 df["Tong_ket"] = (
     0.2 * df["Chuyen-can"]
     + 0.3 * df["Giua-ki"]

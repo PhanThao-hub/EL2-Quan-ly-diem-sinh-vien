@@ -78,4 +78,4 @@ st.pyplot(fig)
 
 # 9. Họ tên và MSSV ở cuối trang (chữ nhỏ)
 st.divider()
-st.caption("Người thực hiện: Phan Thanh Thảo | MSSV: [ĐIỀN_MSSV_CỦA_BẠN]")
+st.caption("Người thực hiện: Phan Thanh Thảo | MSSV: [082308003430]")
